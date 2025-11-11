@@ -1,0 +1,111 @@
+{
+  "host": "0.0.0.0",
+  "port": 8082,
+  "mode": "release",
+  "http": {
+    "enabled": true,
+    "read_timeout": 30000000000,
+    "write_timeout": 30000000000,
+    "idle_timeout": 120000000000,
+    "max_header_bytes": 1048576
+  },
+  "https": {
+    "enabled": false,
+    "port": 8443,
+    "cert_file": "",
+    "key_file": "",
+    "auto_cert": false,
+    "force_https": false,
+    "min_version": "TLS1.2",
+    "cipher_suites": [
+      "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+      "TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+      "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+      "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384"
+    ]
+  },
+  "cors": {
+    "enabled": true,
+    "allow_origins": [
+      "*"
+    ],
+    "allow_methods": [
+      "GET",
+      "POST",
+      "PUT",
+      "DELETE",
+      "OPTIONS",
+      "PATCH"
+    ],
+    "allow_headers": [
+      "Origin",
+      "Content-Type",
+      "Accept",
+      "Authorization",
+      "X-Requested-With"
+    ],
+    "expose_headers": [
+      "Content-Length",
+      "Content-Type"
+    ],
+    "allow_credentials": false,
+    "max_age": 86400
+  },
+  "rate_limit": {
+    "enabled": false,
+    "type": "memory",
+    "redis_addr": "",
+    "redis_db": 0,
+    "global_rate": 1000,
+    "ip_rate": 100,
+    "whitelist": [],
+    "blacklist": [],
+    "rules": []
+  },
+  "security": {
+    "enable_security_headers": true,
+    "x_frame_options": "SAMEORIGIN",
+    "x_content_type_options": "nosniff",
+    "xss_protection": "1; mode=block",
+    "content_security_policy": "default-src 'self'",
+    "strict_transport_security": "max-age=31536000; includeSubDomains",
+    "enable_csrf": false,
+    "csrf_token_key": "csrf_token",
+    "csrf_secure": false,
+    "max_body_size": 10485760,
+    "max_upload_size": 104857600,
+    "max_multipart_memory": 33554432,
+    "enable_ip_filter": false,
+    "allowed_ips": [],
+    "blocked_ips": []
+  },
+  "performance": {
+    "max_concurrent_requests": 1000,
+    "max_workers": 100,
+    "gogc": 100,
+    "max_memory_mb": 2048,
+    "enable_memory_alert": true,
+    "memory_alert_threshold": 0.85,
+    "max_idle_conns": 100,
+    "max_open_conns": 1000,
+    "conn_max_lifetime": 3600000000000,
+    "conn_max_idle_time": 300000000000,
+    "enable_cache": true,
+    "cache_size_mb": 256,
+    "cache_ttl": 3600
+  },
+  "logging": {
+    "level": "info",
+    "format": "json",
+    "output": "file",
+    "file_path": "logs/app.log",
+    "max_size": 100,
+    "max_backups": 10,
+    "max_age": 30,
+    "compress": true,
+    "enable_audit": true,
+    "audit_file_path": "logs/audit.log",
+    "audit_max_size": 100,
+    "audit_max_backups": 30
+  }
+}

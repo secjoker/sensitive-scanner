@@ -1,0 +1,60 @@
+{
+  "configs": {
+    "claude": {
+      "provider": "claude",
+      "model": "claude-3-sonnet-20240229",
+      "api_key": "",
+      "api_base": "https://api.anthropic.com/v1",
+      "temperature": 0.3,
+      "max_tokens": 1000,
+      "top_p": 0.9,
+      "enable_cache": true,
+      "cache_ttl": 3600,
+      "enabled": false,
+      "concurrency_limit": 5,
+      "created_at": "2025-11-07T15:31:24.378688751+08:00",
+      "updated_at": "2025-11-07T15:31:24.378688751+08:00"
+    },
+    "local": {
+      "provider": "local",
+      "model": "llama3",
+      "api_key": "",
+      "api_base": "http://localhost:11434",
+      "temperature": 0.3,
+      "max_tokens": 1000,
+      "top_p": 0.9,
+      "enable_cache": true,
+      "cache_ttl": 3600,
+      "enabled": false,
+      "concurrency_limit": 3,
+      "created_at": "2025-11-07T15:31:24.378688751+08:00",
+      "updated_at": "2025-11-07T15:31:24.378688751+08:00"
+    },
+    "openai": {
+      "provider": "openai",
+      "model": "gpt-4",
+      "api_key": "",
+      "api_base": "https://api.openai.com/v1",
+      "temperature": 0.3,
+      "max_tokens": 1000,
+      "top_p": 0.9,
+      "enable_cache": true,
+      "cache_ttl": 3600,
+      "enabled": false,
+      "concurrency_limit": 5,
+      "created_at": "2025-11-07T15:31:24.378688751+08:00",
+      "updated_at": "2025-11-07T15:31:24.378688751+08:00"
+    }
+  },
+  "active_provider": "local",
+  "stats": {
+    "total_requests": 0,
+    "cached_requests": 0,
+    "failed_requests": 0,
+    "total_tokens": 0,
+    "total_cost": 0,
+    "average_latency": 0,
+    "cache_hit_rate": 0,
+    "last_updated": "2025-11-07T15:31:24.37867626+08:00"
+  }
+}
